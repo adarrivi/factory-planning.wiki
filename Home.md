@@ -23,12 +23,10 @@ This kind of problems, like the [Travelling salesman problem](http://en.wikipedi
 
 First I tried to use [Genetic Algorithms](http://en.wikipedia.org/wiki/Genetic_algorithm) to solve it, but it was a huge mistake because the combination of the best plannings (after being split, recombine and mutate them) almost never produced a valid sibling.
 
-So the second option was to use [Simulated annealing](http://en.wikipedia.org/wiki/Simulated_annealing) to randomize the Planning days.
+So the second option was to use [Simulated Annealing](http://en.wikipedia.org/wiki/Simulated_annealing) to randomize the Planning days.
 The temperature indicates the number of days to be randomized at every step (starting from all of them, and finishing with only one).
 
 Another thing to take into consideration is to try to limit the number of combinations when randomizing the planning. [At the bottom of this page ](http://www.quintiq.com/optimization/technology.html) there is a very nice video about it.
-
-
 
 
 ## Basic Architecture
@@ -42,3 +40,4 @@ The project basic package structure is:
 
 ### Relationships
 The way the different parts interact between them is pretty simple:
+!(Relationships)[https://github.com/adarrivi/factory-planning/blob/master/wiki/images/planningRelationships.PNG]
