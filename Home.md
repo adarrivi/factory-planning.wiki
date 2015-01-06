@@ -18,6 +18,13 @@ Also there are some other satisfaction rules that will add, or remove, points to
 
 And finally: preferences everywhere! Some workers prefer to do some Early shifts, get some holidays here and there... For each of these preferences met, we will also add extra points to the final score.
 
+## Show me pictures! And videos
+Ok ok! This is how the app looks like:
+
+
+And this like to see it in action :)
+
+
 ## Solution
 This kind of problems, like the [Travelling salesman problem](http://en.wikipedia.org/wiki/Travelling_salesman_problem), become very hard to find the optimal result when it grows in size. As an alternative, be can try to get an slightly less optimal result with much less effort.
 
