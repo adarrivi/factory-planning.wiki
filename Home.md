@@ -21,7 +21,7 @@ And finally: preferences everywhere! Some workers prefer to do some Early shifts
 ## Solution
 This kind of problems, like the [Travelling salesman problem](http://en.wikipedia.org/wiki/Travelling_salesman_problem), become very hard to find the optimal result when it grows in size. As an alternative, be can try to get an slightly less optimal result with much less effort.
 
-First I tried to use [Genetic Algorithms](http://en.wikipedia.org/wiki/Genetic_algorithm) to solve it, but it was a huge mistake because the combination of the best plannings (after being split, recombine and mutate them) almost never produced a valid sibling. Please check other of [https://github.com/adarrivi/tsp-genetic](another of my projects) to see and example of how to solve TSP with Genetic Algorithms 
+First I tried to use [Genetic Algorithms](http://en.wikipedia.org/wiki/Genetic_algorithm) to solve it, but it was a huge mistake because the combination of the best plannings (after being split, recombine and mutate them) almost never produced a valid sibling. Please check other of [another of my projects](https://github.com/adarrivi/tsp-genetic) to see and example of how to solve TSP with Genetic Algorithms 
 
 So the second option was to use [Simulated Annealing](http://en.wikipedia.org/wiki/Simulated_annealing) to randomize the Planning days.
 The temperature indicates the number of days to be randomized at every step (starting from all of them, and finishing with only one).
