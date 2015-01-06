@@ -18,11 +18,12 @@ Also there are some other satisfaction rules that will add, or remove, points to
 
 And finally: preferences everywhere! Some workers prefer to do some Early shifts, get some holidays here and there... For each of these preferences met, we will also add extra points to the final score.
 
-## Show me pictures! And videos
-Ok ok! This is how the app looks like:
+## Show me pictures! And videos!
+As you command master!
+This is how the app looks like:
+![screenshot](https://raw.githubusercontent.com/adarrivi/factory-planning/master/wiki/images/screenshot.PNG)
 
-
-And this like to see it in action :)
+And [here](http://youtu.be/pDGEOAqjo-0) to see it in action :)
 
 
 ## Solution
