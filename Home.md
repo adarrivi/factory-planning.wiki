@@ -1,4 +1,4 @@
-The goal of this project is to create a program to find a **good approximation** to the best planning for the workers in a factory, given certain rules and preferences.
+The goal of this project is to find a **good approximation** to the best planning for the workers in a factory, given certain rules and preferences.
 
 
 ## Problem description
@@ -49,6 +49,17 @@ The project basic package structure is:
 ### Relationships
 The way the different parts interact between them is pretty simple:
 ![Relationships](https://raw.githubusercontent.com/adarrivi/factory-planning/master/wiki/images/planningRelationships.PNG)
-Unfortunately there aren't many exiting things in this project, but for:
+
+Unfortunately there aren't many exciting architectural challenges in this project, but for:
 * The use of the [Observer Pattern](http://en.wikipedia.org/wiki/Observer_pattern) to notify the view each time the Annealing Solver finds a better solution. A kind of [Model View Controller](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) but without the Controller, due to the small size of the project.
 
+
+## TODO List
+Here is the list of things that can be improved or are missing:
+- [ ] More Unit tests: I wasn't very sure about the approach to take to solve this problem, so I left them aside (yes, I feel ashamed)
+- [ ] [SonarQube](http://www.sonarqube.org/) analysis: to detect cycles and things I am missing in the code
+- [ ] Dynamic number of Shifts per day: currently there are only two, and they are fixed.
+- [ ] Review the randomization of the plannings: I still have the feeling that many more combinations can be removed.
+- [ ] Not so fast as I would like to: also I have notice that the algorithm finds too many local peaks without - moving forward. Increasing the number of retries fixes it, but it has a high performance impact. 
+- [ ] Deep investigation on resources consumption and bottlenecks: the application needs a round of Jvisualvm to monitor a bit where the time is going, as well as the resources.
+- [ ] Multi-threading: after the previous task, create and process multiple plannings at the same time might improve the speed too.
