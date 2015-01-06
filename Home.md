@@ -21,7 +21,7 @@ And finally: preferences everywhere! Some workers prefer to do some Early shifts
 ## Solution
 This kind of problems, like the [Travelling salesman problem](http://en.wikipedia.org/wiki/Travelling_salesman_problem), become very hard to find the optimal result when it grows in size. As an alternative, be can try to get an slightly less optimal result with much less effort.
 
-First I tried to use [Genetic Algorithms](http://en.wikipedia.org/wiki/Genetic_algorithm) to solve it, but it was a huge mistake because the combination of the best plannings (after being split, recombine and mutate them) almost never produced a valid sibling.
+First I tried to use [Genetic Algorithms](http://en.wikipedia.org/wiki/Genetic_algorithm) to solve it, but it was a huge mistake because the combination of the best plannings (after being split, recombine and mutate them) almost never produced a valid sibling. Please check other of [https://github.com/adarrivi/tsp-genetic](another of my projects) to see and example of how to solve TSP with Genetic Algorithms 
 
 So the second option was to use [Simulated Annealing](http://en.wikipedia.org/wiki/Simulated_annealing) to randomize the Planning days.
 The temperature indicates the number of days to be randomized at every step (starting from all of them, and finishing with only one).
@@ -41,3 +41,6 @@ The project basic package structure is:
 ### Relationships
 The way the different parts interact between them is pretty simple:
 ![Relationships](https://raw.githubusercontent.com/adarrivi/factory-planning/master/wiki/images/planningRelationships.PNG)
+Unfortunately there aren't many exiting things in this project, but for:
+* The use of the [Observer Pattern](http://en.wikipedia.org/wiki/Observer_pattern) to notify the view each time the Annealing Solver finds a better solution. A kind of [Model View Controller](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) but without the Controller, due to the small size of the project.
+
