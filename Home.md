@@ -40,4 +40,4 @@ The project basic package structure is:
 
 ### Relationships
 The way the different parts interact between them is pretty simple:
-!(Relationships)[https://github.com/adarrivi/factory-planning/blob/master/wiki/images/planningRelationships.PNG]
+![Relationships](https://raw.githubusercontent.com/adarrivi/factory-planning/master/wiki/images/planningRelationships.PNG)
