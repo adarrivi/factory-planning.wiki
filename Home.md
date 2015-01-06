@@ -18,6 +18,19 @@ Also there are some other satisfaction rules that will add, or remove, points to
 
 And finally: preferences everywhere! Some workers prefer to do some Early shifts, get some holidays here and there... For each of these preferences met, we will also add extra points to the final score.
 
+## Solution
+This kind of problems, like the [Travelling salesman problem](http://en.wikipedia.org/wiki/Travelling_salesman_problem), become very hard to find the optimal result when it grows in size. As an alternative, be can try to get an slightly less optimal result with much less effort.
+
+First I tried to use [Genetic Algorithms](http://en.wikipedia.org/wiki/Genetic_algorithm) to solve it, but it was a huge mistake because the combination of the best plannings (after being split, recombine and mutate them) almost never produced a valid sibling.
+
+So the second option was to use [Simulated annealing](http://en.wikipedia.org/wiki/Simulated_annealing) to randomize the Planning days.
+The temperature indicates the number of days to be randomized at every step (starting from all of them, and finishing with only one).
+
+Another thing to take into consideration is to try to limit the number of combinations when randomizing the planning. [At the bottom of this page ](http://www.quintiq.com/optimization/technology.html) there is a very nice video about it.
+
+
+
+
 ## Basic Architecture
 ### Package Structure
 The project basic package structure is:
@@ -25,8 +38,7 @@ The project basic package structure is:
 * planning: All the objects that define the model (planning, shifts, workers, days...) are here.
 * problem: Contains the objects that define the properties of a planning problem (number of days, preferred days, worker skills, etc...)
 * view: Has the visual representation of the planning, so we can see some colors and movement going on...
+* annealing: Package containing all the logic to solve the problem using Simulated Annealing
 
 ### Relationships
 The way the different parts interact between them is pretty simple:
-
-
